@@ -1,0 +1,29 @@
+{
+  "run_id": "RUN-20261129-AGD-AUDIT-001",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp": "2026-11-29T08:20:00Z",
+  "substrate": "sandbox Linux x86_64 (hds-f6w4t5qyl7jd 6.12.8+)",
+  "audit_status": "CANONICAL_PATHS_PRESENT",
+  "missing_paths": [],
+  "gate_matrix": {
+    "I": "UNKNOWN",
+    "R": "UNKNOWN",
+    "Q": "UNKNOWN",
+    "Q_inverse": "UNKNOWN",
+    "Omega": "UNKNOWN",
+    "X": "UNKNOWN",
+    "L": "UNKNOWN"
+  },
+  "vacuity_verdict": "NOT_RUN (Lean unavailable in sandbox)",
+  "cross_environment_verdict": "LOCAL_PASS on sandbox x86_64; X remains UNKNOWN pending independent CI substrate confirmation",
+  "local_witness": {
+    "exactness": "PASS",
+    "benchmark_informational": "79.35x",
+    "fallback": "PASS",
+    "note": "same-substrate does not close X per protocol"
+  },
+  "speedups_measured": "none in this run; historical/formal preserved as-is",
+  "evidence_class": "AUDIT_OBSERVATION",
+  "quarantined": ["no promotion attempted"],
+  "notes": "Full promotion requires independent CI X, Lean vacuity L, and strict_gate.py on complete certificates. AGD measuredHundredths=1596 separation preserved. NEON not promoted. SIM2XR historical only."
+}
