@@ -1,0 +1,12 @@
+{
+  "run_id": "AGD-PCSS-20261201T082116Z-46e0c0f2",
+  "gates": {
+    "integrity": false,
+    "reproducibility": false,
+    "quotient_forward": false,
+    "reconstruction_reverse": false,
+    "invariants": false,
+    "performance": false,
+    "lean": false
+  }
+}
