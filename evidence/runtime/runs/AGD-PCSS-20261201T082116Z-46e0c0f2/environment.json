@@ -1,0 +1,10 @@
+{
+  "run_id": "AGD-PCSS-20261201T082116Z-46e0c0f2",
+  "platform": "Linux-6.12.8+-x86_64-with-glibc2.36",
+  "machine": "x86_64",
+  "python": "3.10.21",
+  "gcc": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+  "uname": "Linux hds-kh69g73balzc 6.12.8+ #1 SMP Tue Jul 21 13:56:45 UTC 2026 x86_64 GNU/Linux",
+  "lean_available": false,
+  "note": "Lean toolchain absent; vacuity gate not re-executed"
+}

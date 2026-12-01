@@ -1,0 +1,34 @@
+{
+  "run_id": "AGD-PCSS-20261201T082116Z-46e0c0f2",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "evidence_class": "AUDIT_ONLY",
+  "vacuity_verdict": "VACUITY_PASS (existing report; not re-executed — Lean toolchain absent in this substrate)",
+  "cross_environment_verdict": "UNKNOWN",
+  "substrate": "x86_64-linux (local sandbox); canonical CI artifact github-x86_64.txt absent",
+  "gate_matrix": {
+    "I": "PASS (repo pin + file hashes recorded)",
+    "R": "NOT_EXECUTED (audit cycle; no new candidate wall-clock run under pcss_native_runner_v2)",
+    "Q": "NOT_EXECUTED",
+    "Q_inv": "NOT_EXECUTED",
+    "Omega": "NOT_EXECUTED",
+    "X": "UNKNOWN (local witness PASS informational only; no independent CI substrate artifact; same-arch local run does not close X)",
+    "L": "PARTIAL (existing vacuity_report.json reports VACUITY_PASS with no sorryAx; re-execution blocked by missing Lean)"
+  },
+  "measured_speedups": {
+    "agd_quotient_formal_work_ratio": 16,
+    "agd_quotient_historical_wall_aarch64": "15.96x (measuredHundredths=1596; historical; theorem measured ≠ work_ratio×100 preserved)",
+    "neon_n512_historical": "11.554x (3/3 >1; NOT publishable — Q/Qinv/Omega false)",
+    "muni_local_x86_64_informational": "77.912x (timing informational only; exactness and fallback PASS)",
+    "sim2xr_historical": "16.5–17.6x (HISTORICAL_ARTIFACT only until independent rerun)"
+  },
+  "determinism_verdict": "NOT_ASSESSED (no pcss_native_runner_v2 execution)",
+  "quarantined": [
+    "NEON N512 (Q, Q^{-1}, Ω false — do not promote)",
+    "SIM2XR (HISTORICAL_ARTIFACT)",
+    "All MUNI-family candidates pending canonical X=PASS from independent CI substrate",
+    "Any promotion requiring L=true until vacuity re-executed under Lean"
+  ],
+  "establishes": "Canonical wiring intact; formal AGD work ratio 16 with measured/work separation theorem holds in Lean specimen; local x86_64 witness executes with max_abs_error=0, bitwise equal, fallback exact; existing vacuity report PASS; no promotion authorized.",
+  "unestablished": "Independent cross-environment X gate (no github-x86_64.txt); re-execution of vacuity gate; any STRONG_LOCAL or VERIFIED status; wall-clock re-measurement of AGD/NEON/SIM2XR under canonical executor; publisher/strict_gate.py satisfaction for any new certificate.",
+  "claim_strength": "AUDIT_ONLY <= EVIDENCE_STRENGTH"
+}
