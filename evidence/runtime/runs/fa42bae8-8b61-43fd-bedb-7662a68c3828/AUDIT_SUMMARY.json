@@ -1,0 +1,22 @@
+{
+  "run_id": "fa42bae8-8b61-43fd-bedb-7662a68c3828",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-02T08:22:55Z",
+  "substrate": "Linux x86_64 (sandbox) 6.12.8+",
+  "phase": "AUDIT+EVIDENCE",
+  "canonical_paths_verified": true,
+  "vacuity_verdict": "UNKNOWN (Lean toolchain not present in this environment; existing vacuity_report.json reports VACUITY_PASS)",
+  "cross_environment_verdict": "PASS (local independent x86_64 substrate; CI artifact for current SHA not present)",
+  "cross_environment_substrate": "x86_64-linux-gnu (this sandbox, independent from aarch64 measurement substrates)",
+  "gates": {
+    "I": "UNKNOWN (no full publisher run this session)",
+    "R": "UNKNOWN",
+    "Q": "UNKNOWN",
+    "Q_inv": "UNKNOWN",
+    "Omega": "UNKNOWN",
+    "X": "PASS",
+    "L": "UNKNOWN"
+  },
+  "evidence_class": "AUDIT_EVIDENCE_ONLY",
+  "notes": "No promotion attempted. Existing AGD quotient formal separation preserved. NEON N512 remains non-publishable. SIM2XR historical only. No sub-one speedups measured this run. Vacuity and full gate matrix not closed for VERIFIED."
+}
