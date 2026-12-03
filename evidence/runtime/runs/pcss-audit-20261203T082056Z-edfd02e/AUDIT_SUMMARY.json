@@ -1,0 +1,47 @@
+{
+  "run_id": "pcss-audit-20261203T082056Z-edfd02e",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-03T08:20:56Z",
+  "substrate": {
+    "arch": "x86_64",
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "note": "This is NOT the independent CI substrate used by agd-cross-environment-witness.yml (ubuntu-24.04 x86-64 GitHub runner). Local execution of the witness was not performed."
+  },
+  "canonical_paths": "all declared paths present",
+  "vacuity_gate": {
+    "executed_here": false,
+    "reason": "lean binary not present; vacuity_check.py requires Lean toolchain and expected src layout under ops/vacuity/src",
+    "existing_report": "muni-production/ops/vacuity/vacuity_report.json present; lists modules including ProofCarryingTransformation.lean with compiles:true and empty flags. Historical October 9 vacuity was corrected in-file.",
+    "verdict": "VACUITY_UNKNOWN (not re-executed)",
+    "l_gate": false
+  },
+  "cross_environment": {
+    "witness_source": "muni-production/tests/cross_environment_witness.cpp present",
+    "ci_workflow": ".github/workflows/agd-cross-environment-witness.yml present",
+    "committed_artifact": "evidence/runtime/cross-environment/ not present in tree",
+    "executed_here": false,
+    "verdict": "X=UNKNOWN",
+    "note": "Same-device or missing independent-substrate witness does not close X."
+  },
+  "gate_matrix": {
+    "I": "UNKNOWN (no fresh certificate)",
+    "R": "UNKNOWN",
+    "Q": "UNKNOWN",
+    "Qinv": "UNKNOWN",
+    "Omega": "UNKNOWN",
+    "X": "UNKNOWN",
+    "L": "UNKNOWN"
+  },
+  "candidates_status": {
+    "AGD_quotient": "formal workRatio=16 load-bearing; measuredHundredths=1596 with explicit ≠ theorem. No fresh wall-clock measurement this run.",
+    "NEON_N512": "11.554x historical; Q/Qinv/Omega false; not publishable. Unchanged.",
+    "SIM2XR": "HISTORICAL_ARTIFACT only.",
+    "MUNI_kernels": "source present; correspondence proofs present; no fresh execution.",
+    "QKXR_towers": "source present; no fresh execution."
+  },
+  "evidence_class": "AUDIT_ONLY",
+  "promotions": "none",
+  "quarantined": ["any candidate lacking fresh independent X or re-verified L"],
+  "established": "Repository wiring intact at pinned commit. Formal AGD work-ratio/measured separation preserved. Vacuity correction of ProofCarryingTransformation.lean is present in tree.",
+  "unestablished": "Fresh vacuity execution, independent-substrate cross-environment witness, any performance measurement, any gate closure, any promotion to STRONG_LOCAL or VERIFIED."
+}
