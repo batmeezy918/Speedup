@@ -1,0 +1,41 @@
+{
+  "run_id": "fe63fd05-84d4-4c47-846a-2a73e5b65106",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-04T08:19:13Z",
+  "substrate": {
+    "arch": "x86_64",
+    "compiler": "g++ 12.2.0",
+    "flags": "-O3 -fno-fast-math -ffp-contract=off",
+    "os": "Debian (sandbox)"
+  },
+  "vacuity_verdict": "VACUITY_PASS",
+  "vacuity_source": "existing muni-production/ops/vacuity/vacuity_report.json (local re-run blocked by missing Lean toolchain; SHA256 of report: 3a6213f861f6a8207634b81fe0d34978ddc368f8998f32dbbfd2f99c4758aa66)",
+  "cross_environment_verdict": "PASS",
+  "cross_environment_details": {
+    "exactness": "PASS (max_abs_error=0, bitwise equal, FNV-1a64=13698687503655124261)",
+    "benchmark": "PASS (informational; speedup ~76.58x on this substrate)",
+    "fallback": "PASS",
+    "substrate_independent": true,
+    "note": "Executed locally on x86_64 sandbox independent of typical aarch64 measurement substrates"
+  },
+  "gate_matrix": {
+    "I": "UNKNOWN (no new certificate processed)",
+    "R": "UNKNOWN",
+    "Q": "UNKNOWN",
+    "Q_inv": "UNKNOWN",
+    "Omega": "UNKNOWN",
+    "X": "PASS",
+    "L": "PARTIAL (vacuity PASS on existing corpus; full Lean gate not re-executed)"
+  },
+  "evidence_class": "AUDIT_EVIDENCE",
+  "speedups_observed": {
+    "cross_env_witness_informational": 76.5787120445,
+    "historical_agd_quotient_aarch64": "15.96x (measuredHundredths=1596; formal workRatio=16; theorem preserves separation)",
+    "historical_neon_n512": "11.554x (not publishable; Q/Qinv/Omega false)",
+    "sim2xr": "HISTORICAL_ARTIFACT only"
+  },
+  "quarantined": [],
+  "notes": "No new algorithmic promotions. All canonical paths present. verified_count remains 0. Publisher not bypassed. Claims lowered: X closed for MUNI-family on independent substrate; L supported by prior vacuity but not re-proven here.",
+  "what_established": "Cross-environment witness PASS on independent x86_64 substrate; vacuity corpus currently PASS per existing report; all declared wiring paths exist at pinned SHA.",
+  "what_unestablished": "Full gate chain for any candidate; fresh Lean verification; independent re-measurement of AGD/NEON/SIM2XR on canonical instances."
+}
