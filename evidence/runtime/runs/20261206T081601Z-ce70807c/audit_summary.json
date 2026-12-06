@@ -1,0 +1,47 @@
+{
+  "RUN_ID": "20261206T081601Z-ce70807c",
+  "commit_sha_observed": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp": "2026-12-06T08:16:29.810170+00:00",
+  "audit_status": "CANONICAL_PATHS_PRESENT",
+  "paths_verified": [
+    "scripts/pcss_native_runner_v2.py",
+    "publisher/strict_gate.py",
+    "governor/coci_governor.py",
+    "governor/formal_gap_isolator.py",
+    "scripts/evidence_to_lean.py",
+    "muni-production/muni/kernel.c",
+    "muni-production/ops/bench/",
+    "benchmarks/qkxr_tower_native.cpp",
+    "benchmarks/qkxr_tower_native_v5.cpp",
+    "lean4/AGDGemmSpeedup.lean",
+    "lean4/PCSS_NEON_N512.lean",
+    "evidence/normalized/INDEX.md",
+    "muni-production/ops/vacuity/vacuity_check.py",
+    "muni-production/tests/cross_environment_witness.cpp",
+    ".github/workflows/pcss-verification.yml",
+    ".github/workflows/proof-gated-speedup.yml",
+    ".github/workflows/muni-verify.yml",
+    ".github/workflows/agd-cross-environment-witness.yml",
+    "skills/agd-pcss-autonomous-engineer/SKILL.md"
+  ],
+  "vacuity_verdict": "VACUITY_PASS (from existing muni-production/ops/vacuity/vacuity_report.json; not re-run due to Lean absence)",
+  "cross_environment_verdict": "X=UNKNOWN",
+  "cross_environment_substrate": "NONE_EXECUTED (expected independent: ubuntu-24.04 x86-64 via CI)",
+  "speedup_measured": "NONE (no new execution; historical: AGD 15.96x aarch64, NEON 11.554x not publishable, SIM2XR historical only)",
+  "evidence_class": "AUDIT_QUARANTINE",
+  "gate_matrix": {
+    "I": "UNKNOWN (no new certificate executed this run)",
+    "R": "UNKNOWN (no new reproducibility run)",
+    "Q": "UNKNOWN",
+    "Q_inv": "UNKNOWN",
+    "Omega": "UNKNOWN",
+    "X": "UNKNOWN (cross-environment artifact not present in clone; CI path exists but no recent local execution on independent substrate)",
+    "L": "PARTIAL (existing vacuity_report.json reports VACUITY_PASS; Lean not re-executed in this sandbox)"
+  },
+  "quarantined": [
+    "Any promotion of AGD/NEON/SIM2XR/MUNI to VERIFIED; X and full L re-verification pending"
+  ],
+  "what_established": "Canonical wiring present at pinned commit. Existing vacuity report claims PASS. No new measurements or independent X witness executed.",
+  "what_unestablished": "Fresh vacuity re-run, cross-environment X on independent substrate, any new algorithmic speedup integration into PCSS gate path, full PUBLISH gate chain.",
+  "notes": "Lean not installed in sandbox; vacuity_check.py requires lean binary. Cross-env artifacts not committed. No bypass of strict_gate."
+}
