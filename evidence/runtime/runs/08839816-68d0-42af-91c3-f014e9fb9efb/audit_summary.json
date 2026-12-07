@@ -1,0 +1,36 @@
+{
+  "run_id": "08839816-68d0-42af-91c3-f014e9fb9efb",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-07T08:31:18Z",
+  "host_arch": "x86_64",
+  "host_os": "Debian 12",
+  "paths_audited": {
+    "scripts/pcss_native_runner_v2.py": "present",
+    "publisher/strict_gate.py": "present",
+    "governor/coci_governor.py": "present",
+    "governor/formal_gap_isolator.py": "present",
+    "scripts/evidence_to_lean.py": "present",
+    "muni-production/muni/kernel.c": "present",
+    "benchmarks/qkxr_tower_native.cpp": "present",
+    "lean4/AGDGemmSpeedup.lean": "present",
+    "muni-production/proof/*.lean": "present",
+    "evidence/normalized/INDEX.md": "present",
+    ".github/workflows/*": "present"
+  },
+  "vacuity_gate": {
+    "status": "NOT_REEXECUTABLE",
+    "reason": "vacuity_check.py SRC points to non-existent ops/vacuity/src/; proof sources are in muni-production/proof/. Existing vacuity_report.json claims VACUITY_PASS but cannot be regenerated without path correction. Lean toolchain absent on this host.",
+    "prior_report_verdict": "VACUITY_PASS"
+  },
+  "cross_environment_X": {
+    "status": "UNKNOWN",
+    "reason": "No evidence/runtime/cross-environment/ artifacts present. CI workflow agd-cross-environment-witness.yml exists but no recent github-x86_64.txt observed. This host is x86_64 Debian, but independent substrate witness not executed here.",
+    "substrate_identity": "none"
+  },
+  "strict_gate": "not_invoked_no_new_certificate",
+  "measured_speedups": "none_this_run",
+  "evidence_class": "AUDIT_ONLY_CANDIDATE",
+  "quarantined": ["vacuity re-execution path", "X-gate artifacts"],
+  "established": "Canonical wiring present at pinned SHA. Prior vacuity report exists. No new measurements.",
+  "unestablished": "Current L predicate (vacuity re-run), X predicate (independent substrate witness), any algorithmic promotion."
+}
