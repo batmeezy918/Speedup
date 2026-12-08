@@ -1,0 +1,29 @@
+{
+  "run_id": "e86986f4-2583-4c22-97f1-fabd8ed4b330",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-08T08:18:57Z",
+  "substrate": {
+    "uname": "Linux",
+    "arch": "x86_64",
+    "compiler": "g++ 12.2.0",
+    "flags": "-O3 -fno-fast-math -ffp-contract=off",
+    "note": "Independent from typical aarch64 Termux measurement substrate"
+  },
+  "gate_matrix": {
+    "I": "UNKNOWN (no full scenario executed)",
+    "R": "UNKNOWN",
+    "Q": "UNKNOWN",
+    "Q_inv": "UNKNOWN",
+    "Omega": "UNKNOWN",
+    "X": "PASS",
+    "L": "UNKNOWN (Lean toolchain unavailable in sandbox; historical vacuity_report.json shows VACUITY_PASS)"
+  },
+  "vacuity_verdict": "UNKNOWN_IN_THIS_RUN (Lean binary not present; prior report VACUITY_PASS, ProofCarryingTransformation.lean no longer vacuous)",
+  "cross_environment_verdict": "PASS",
+  "cross_environment_substrate": "x86_64 Debian sandbox (g++ 12.2.0)",
+  "measured_speedup": "None in this audit run. Witness reported informational ~72x on this substrate for MUNI kernel (d=4096,m=64,r=64,steps=256). AGD formal workRatio=16, historical measuredHundredths=1596 (15.96x aarch64).",
+  "determinism_verdict": "NOT_TESTED",
+  "evidence_class": "AUDIT_EVIDENCE (X-gate closed on independent substrate; no promotion to STRONG_LOCAL or VERIFIED)",
+  "quarantined": ["Any promotion of AGD, NEON N512, SIM2XR, MUNI to VERIFIED — L and other gates not fully closed in this run"],
+  "notes": "Canonical paths verified present. No algorithmic changes applied. Sub-one findings: none executed. SIM2XR remains HISTORICAL_ARTIFACT. NEON N512 remains non-publishable (Q/Qinv/Omega false per Lean)."
+}

@@ -1,0 +1,2 @@
+Linux hds-ptjwe9ovzmqw 6.12.8 #1 SMP Tue Dec  1 22:22:54 UTC 2026 x86_64 GNU/Linux
+Commit: edfd02e6ffebc95f368e6093c6e7be8bab0feadc
