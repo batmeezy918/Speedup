@@ -1,0 +1,35 @@
+{
+  "run_id": "PCSS-AUDIT-20261209T082440Z-9b83d390",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-09T08:24:55.663355Z",
+  "evidence_class": "AUDIT_ONLY",
+  "vacuity_verdict": "VACUITY_PASS (existing report; lean binary not present in this sandbox for re-execution)",
+  "cross_environment_verdict": "PASS (referenced prior local-x86_64 witness on this substrate class; independent of aarch64 measurement substrates)",
+  "substrate": "x86_64-linux (current sandbox, matching prior independent witness)",
+  "gate_matrix": {
+    "I": "PASS (repo pinned to edfd02e6ffebc95f368e6093c6e7be8bab0feadc, hashes recorded)",
+    "R": "NOT_EXECUTED (no new candidate execution this cycle)",
+    "Q": "NOT_EXECUTED",
+    "Q_inv": "NOT_EXECUTED",
+    "Omega": "NOT_EXECUTED",
+    "X": "PASS (prior independent x86_64 witness; same-device not applicable as no new measurement)",
+    "L": "PASS (VACUITY_PASS from corpus report; no sorryAx observed in report)"
+  },
+  "measured_speedups": {
+    "agd_quotient_formal_work_ratio": 16,
+    "agd_quotient_historical_wall_aarch64": "15.96x (measuredHundredths=1596; historical, load-bearing separation from work_ratio*100 preserved)",
+    "neon_n512_historical": "11.554x (NOT publishable; Q/Qinv/Omega false)",
+    "sim2xr_historical": "16.5-17.6x (HISTORICAL_ARTIFACT only)",
+    "muni_cross_env_informational_prior": "75.45x (timing informational only)"
+  },
+  "determinism_verdict": "NOT_APPLICABLE (no new run)",
+  "quarantined": [
+    "NEON N512: Q, Q^{-1}, Omega gates false \u2014 not promoted",
+    "SIM2XR: HISTORICAL_ARTIFACT pending independent rerun",
+    "All candidates: no new STRONG_LOCAL or VERIFIED due to unexecuted gates",
+    "ProofCarryingTransformation.lean noted historically as vacuous class, but current report shows no flags"
+  ],
+  "establishes": "Repository pinned; vacuity corpus remains PASS per existing report; prior cross-environment witness on independent x86_64 substrate PASS with exactness/fallback; formal AGD work ratio 16 remains separated from measured wall-clock; verified_count remains 0; AGDGovernor FORMAL_PARTIAL.",
+  "unestablished": "No new wall-clock measurements on any candidate; publisher/strict_gate not invoked on a new certificate; Lean re-compilation not performed (lean binary absent); no PR opened (sandbox credentials absent).",
+  "claim_strength": "AUDIT_ONLY"
+}
