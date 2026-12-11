@@ -1,0 +1,4 @@
+Commit: edfd02e6ffebc95f368e6093c6e7be8bab0feadc
+Vacuity (from committed report): VACUITY_PASS
+Cross-environment witness run on sandbox x86-64: CROSS_ENVIRONMENT=PASS
+All declared paths present.
