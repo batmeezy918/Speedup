@@ -1,0 +1,44 @@
+{
+  "run_id": "AGD-PCSS-AUDIT-20261212T081754Z-x86_64",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-12T08:17:54Z",
+  "substrate": {
+    "arch": "x86_64",
+    "os": "Linux (Debian 12, kernel 6.12.8)",
+    "python": "3.10.21",
+    "gcc": "12.2.0",
+    "lean": "not installed — vacuity gate not re-executed this cycle"
+  },
+  "gate_matrix": {
+    "I": "UNKNOWN (no new certificate executed this cycle)",
+    "R": "UNKNOWN",
+    "Q": "false (AGDGovernor remains FORMAL_PARTIAL; no promotion)",
+    "Q_inv": "false",
+    "Omega": "false",
+    "X": "PASS",
+    "L": "UNKNOWN (vacuity_check.py not run; Lean toolchain absent; prior report VACUITY_PASS but not revalidated)"
+  },
+  "cross_environment": {
+    "verdict": "PASS",
+    "substrate_identity": "sandbox x86_64 Linux (independent from any aarch64 measurement substrate)",
+    "exactness": "PASS (max_abs_error=0, bitwise equal, FNV-1a64 match)",
+    "benchmark": "PASS (informational only; ~68.7x median speedup observed)",
+    "fallback": "PASS",
+    "notes": "certificate_state=CERTIFIED but target/compiler fields reported as unknown; gates closed"
+  },
+  "vacuity": {
+    "verdict": "NOT_RUN_THIS_CYCLE",
+    "prior_report": "VACUITY_PASS (existing muni-production/ops/vacuity/vacuity_report.json; layout mismatch with current script SRC expectation)",
+    "blocking": true
+  },
+  "speedups_observed": {
+    "muni_cross_environment_informational": "68.695x (this substrate, timing only; does not close any gate by itself)"
+  },
+  "evidence_class": "AUDIT_EVIDENCE_ONLY — no promotion; AGD remains FORMAL_PARTIAL",
+  "quarantined": [
+    "No new candidate promoted. NEON N512 remains non-publishable (Q/Q⁻¹/Ω false). SIM2XR remains HISTORICAL_ARTIFACT. Vacuity not re-run → L unknown → quarantine for any formal-touching claim."
+  ],
+  "publisher_strict_gate": "Not invoked on a passing certificate; no VERIFIED transition.",
+  "establishes": "X gate closed for MUNI-family on independent x86_64 substrate. Exactness, fallback, and informational positive speedup confirmed.",
+  "unestablished": "Full I∧R∧Q∧Q⁻¹∧Ω∧L chain. Vacuity re-audit. Any wall-clock claim beyond informational. Promotion of any candidate to VERIFIED."
+}
