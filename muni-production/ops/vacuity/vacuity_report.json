@@ -1,6 +1,120 @@
 {
   "schema": "muni.formal-vacuity-audit.v1",
   "modules": {
+    "AGD_C_KERNEL_CORRESPONDENCE.lean": {
+      "compiles": true,
+      "axiom_free_lines": 5,
+      "sorryAx_lines": 0,
+      "v2_true_defined_props": [],
+      "v4_unresolvable_imports": [],
+      "theorems": [
+        "csum_congr",
+        "cOriginalApply_preserves_invariant",
+        "cInvariant_iterate",
+        "cProject_commutes",
+        "cProject_commutes_at",
+        "cQuotient_tracks_projection",
+        "cReconstruct_exact"
+      ],
+      "v1_conclusions": [
+        {
+          "theorem": "AGD.csum_congr",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cOriginalApply_preserves_invariant",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cInvariant_iterate",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cProject_commutes",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cProject_commutes_at",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cQuotient_tracks_projection",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cReconstruct_exact",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        }
+      ],
+      "flags": [],
+      "axis_vacuity": "PASS",
+      "axis_axioms": "AXIOM_FREE"
+    },
+    "AGD_C_KERNEL_FLOAT_CORRESPONDENCE.lean": {
+      "compiles": true,
+      "axiom_free_lines": 0,
+      "sorryAx_lines": 0,
+      "v2_true_defined_props": [],
+      "v4_unresolvable_imports": [],
+      "theorems": [
+        "fsum_congr",
+        "cOriginalApply_preserves_invariant",
+        "cInvariant_iterate",
+        "cProject_commutes_at",
+        "cQuotient_tracks_projection",
+        "cReconstruct_exact",
+        "float_arith_is_axiom_bearing"
+      ],
+      "v1_conclusions": [
+        {
+          "theorem": "AGD.fsum_congr",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cOriginalApply_preserves_invariant",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cInvariant_iterate",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cProject_commutes_at",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cQuotient_tracks_projection",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.cReconstruct_exact",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.float_arith_is_axiom_bearing",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        }
+      ],
+      "flags": [],
+      "axis_vacuity": "PASS",
+      "axis_axioms": "AXIOM_BEARING",
+      "axis_axioms_justified": true,
+      "axis_axioms_reason": "Classical.choice is forced by Lean's core Float arithmetic (see float_arith_is_axiom_bearing in that file). Unavoidable in Lean 4 core; a zero-axiom IEEE-754 proof is impossible here."
+    },
     "AGD_EQUIVALENCE_QUOTIENT_CORE.lean": {
       "compiles": true,
       "axiom_free_lines": 3,
@@ -29,11 +143,13 @@
           "detail": "conclusion does not reduce to True"
         }
       ],
-      "flags": []
+      "flags": [],
+      "axis_vacuity": "PASS",
+      "axis_axioms": "AXIOM_FREE"
     },
     "AGD_GAP_DERIVATION.lean": {
       "compiles": true,
-      "axiom_free_lines": 19,
+      "axiom_free_lines": 17,
       "sorryAx_lines": 0,
       "v2_true_defined_props": [],
       "v4_unresolvable_imports": [],
@@ -51,8 +167,6 @@
         "orbit_gap_free_certifies",
         "pipeline_gap_on_range",
         "pipeline_gap_surjective",
-        "pipeline_refinement_composes",
-        "pipeline_fixed_point_does_not_imply_refinement",
         "forward_invariant_iterate",
         "sector_intersection",
         "sector_intersection_iterate"
@@ -124,16 +238,6 @@
           "detail": "conclusion does not reduce to True"
         },
         {
-          "theorem": "AGD.pipeline_refinement_composes",
-          "status": "NONTRIVIAL",
-          "detail": "conclusion does not reduce to True"
-        },
-        {
-          "theorem": "AGD.pipeline_fixed_point_does_not_imply_refinement",
-          "status": "NONTRIVIAL",
-          "detail": "conclusion does not reduce to True"
-        },
-        {
           "theorem": "AGD.forward_invariant_iterate",
           "status": "NONTRIVIAL",
           "detail": "conclusion does not reduce to True"
@@ -149,43 +253,9 @@
           "detail": "conclusion does not reduce to True"
         }
       ],
-      "flags": []
-    },
-    "AGD_PIPELINE_GAP_CORRECTED.lean": {
-      "compiles": true,
-      "axiom_free_lines": 4,
-      "sorryAx_lines": 0,
-      "v2_true_defined_props": [],
-      "v4_unresolvable_imports": [],
-      "theorems": [
-        "composed_refinement",
-        "stage_two_relation_on_range",
-        "stage_two_relation_surjective",
-        "old_fixed_point_condition_is_insufficient"
-      ],
-      "v1_conclusions": [
-        {
-          "theorem": "AGD.composed_refinement",
-          "status": "NONTRIVIAL",
-          "detail": "conclusion does not reduce to True"
-        },
-        {
-          "theorem": "AGD.stage_two_relation_on_range",
-          "status": "NONTRIVIAL",
-          "detail": "conclusion does not reduce to True"
-        },
-        {
-          "theorem": "AGD.stage_two_relation_surjective",
-          "status": "NONTRIVIAL",
-          "detail": "conclusion does not reduce to True"
-        },
-        {
-          "theorem": "AGD.old_fixed_point_condition_is_insufficient",
-          "status": "NONTRIVIAL",
-          "detail": "conclusion does not reduce to True"
-        }
-      ],
-      "flags": []
+      "flags": [],
+      "axis_vacuity": "PASS",
+      "axis_axioms": "AXIOM_FREE"
     },
     "AGD_TENSOR_INSTANTIATION.lean": {
       "compiles": true,
@@ -227,55 +297,71 @@
           "detail": "conclusion does not reduce to True"
         }
       ],
-      "flags": []
+      "flags": [],
+      "axis_vacuity": "PASS",
+      "axis_axioms": "AXIOM_FREE"
     },
-    "AGD_TENSOR_OPERATOR_BRIDGE.lean": {
+    "AGD_WORK_COUNT.lean": {
       "compiles": true,
-      "axiom_free_lines": 6,
+      "axiom_free_lines": 8,
       "sorryAx_lines": 0,
       "v2_true_defined_props": [],
       "v4_unresolvable_imports": [],
       "theorems": [
-        "iterate_pointwise_congr",
-        "fullStep_preserves_invariant",
-        "forward_refinement",
-        "iterate_preserves_invariant",
-        "recursive_forward_refinement",
-        "recursive_exact_reconstruction"
+        "rowLen_eq",
+        "full_step_op_count",
+        "quotient_step_op_count",
+        "quotient_is_one_over_m_of_full",
+        "op_count_ratio_is_m",
+        "no_replication_means_no_saving",
+        "saving_grows_with_m",
+        "quotient_never_costs_more"
       ],
       "v1_conclusions": [
         {
-          "theorem": "AGD.iterate_pointwise_congr",
+          "theorem": "AGD.rowLen_eq",
           "status": "NONTRIVIAL",
           "detail": "conclusion does not reduce to True"
         },
         {
-          "theorem": "AGD.fullStep_preserves_invariant",
+          "theorem": "AGD.full_step_op_count",
           "status": "NONTRIVIAL",
           "detail": "conclusion does not reduce to True"
         },
         {
-          "theorem": "AGD.forward_refinement",
+          "theorem": "AGD.quotient_step_op_count",
           "status": "NONTRIVIAL",
           "detail": "conclusion does not reduce to True"
         },
         {
-          "theorem": "AGD.iterate_preserves_invariant",
+          "theorem": "AGD.quotient_is_one_over_m_of_full",
           "status": "NONTRIVIAL",
           "detail": "conclusion does not reduce to True"
         },
         {
-          "theorem": "AGD.recursive_forward_refinement",
+          "theorem": "AGD.op_count_ratio_is_m",
           "status": "NONTRIVIAL",
           "detail": "conclusion does not reduce to True"
         },
         {
-          "theorem": "AGD.recursive_exact_reconstruction",
+          "theorem": "AGD.no_replication_means_no_saving",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.saving_grows_with_m",
+          "status": "NONTRIVIAL",
+          "detail": "conclusion does not reduce to True"
+        },
+        {
+          "theorem": "AGD.quotient_never_costs_more",
           "status": "NONTRIVIAL",
           "detail": "conclusion does not reduce to True"
         }
       ],
-      "flags": []
+      "flags": [],
+      "axis_vacuity": "PASS",
+      "axis_axioms": "AXIOM_FREE"
     },
     "ProofCarryingQuotient.lean": {
       "compiles": true,
@@ -323,7 +409,9 @@
           "detail": "conclusion does not reduce to True"
         }
       ],
-      "flags": []
+      "flags": [],
+      "axis_vacuity": "PASS",
+      "axis_axioms": "AXIOM_FREE"
     },
     "ProofCarryingTransformation.lean": {
       "compiles": true,
@@ -365,7 +453,9 @@
           "detail": "conclusion does not reduce to True"
         }
       ],
-      "flags": []
+      "flags": [],
+      "axis_vacuity": "PASS",
+      "axis_axioms": "AXIOM_FREE"
     }
   },
   "verdict": "VACUITY_PASS",
