@@ -1,0 +1,39 @@
+{
+  "run_id": "pcss-20261214T082213Z-0447806d",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-14T08:22:45Z",
+  "substrate": {
+    "arch": "x86_64",
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "kernel": "6.12.8",
+    "python": "Python 3.10.21"
+  },
+  "canonical_paths": "all_declared_paths_present",
+  "vacuity": {
+    "executed": false,
+    "reason": "lean binary not found in environment; vacuity_check.py raised FileNotFoundError",
+    "committed_report_verdict": "VACUITY_PASS",
+    "live_verdict": "VACUITY_UNKNOWN",
+    "note": "Existing committed vacuity_report.json claims VACUITY_PASS with all modules NONTRIVIAL; live re-execution blocked by missing Lean toolchain"
+  },
+  "cross_environment": {
+    "verdict": "X=UNKNOWN",
+    "reason": "no evidence/runtime/cross-environment/ artifacts present; no C++ compiler available to build and run muni-production/tests/cross_environment_witness.cpp locally; CI workflow exists but no recent artifact verified",
+    "substrate_identity": "sandbox x86_64 (Debian 12) — not executed"
+  },
+  "publisher": "not_invoked_no_certificate",
+  "speedups_measured": [],
+  "evidence_class": "AUDIT_ONLY_QUARANTINE",
+  "gates": {
+    "I": false,
+    "R": false,
+    "Q": false,
+    "Q_inv": false,
+    "Omega": false,
+    "X": "UNKNOWN",
+    "L": "UNKNOWN"
+  },
+  "quarantined": ["all_candidates_pending_toolchain_and_independent_witness"],
+  "established": "Repo wiring confirmed at commit edfd02e6ffebc95f368e6093c6e7be8bab0feadc; all declared canonical paths exist; committed vacuity report present claiming PASS",
+  "unestablished": "Live vacuity execution, cross-environment witness on independent substrate, any wall-clock speedup measurement, full gate matrix for any candidate"
+}
