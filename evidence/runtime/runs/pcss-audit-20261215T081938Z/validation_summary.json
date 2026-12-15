@@ -1,0 +1,18 @@
+{
+  "run_id": "pcss-audit-20261215T081938Z-edfd02e",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-15T08:19:43.570658+00:00",
+  "substrate": "x86_64-linux (sandbox)",
+  "vacuity_verdict": "VACUITY_PASS (existing report; Lean toolchain absent, re-run not possible)",
+  "cross_environment_verdict": "PASS (local x86_64 independent substrate, timing informational 76.1x)",
+  "gate_matrix": {
+    "I": false,
+    "R": false,
+    "Q": false,
+    "Qinv": false,
+    "Omega": false,
+    "X": true,
+    "L": true
+  },
+  "notes": "Audit only; no new algorithmic promotion. NEON remains non-publishable. AGD formal workRatio=16 preserved with measured separation. X closed locally on independent arch."
+}
