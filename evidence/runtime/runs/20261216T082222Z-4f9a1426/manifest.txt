@@ -1,0 +1,6 @@
+RUN_ID=20261216T082222Z-4f9a1426
+commit=edfd02e6ffebc95f368e6093c6e7be8bab0feadc
+date=2026-12-16T08:22:55Z
+arch=x86_64
+vacuity_existing=VACUITY_PASS (from prior report; Lean not available to re-execute)
+cross_environment=PASS on sandbox x86_64 (independent of typical aarch64 measurements)
