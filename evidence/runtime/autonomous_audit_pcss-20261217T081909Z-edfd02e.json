@@ -1,0 +1,33 @@
+{
+  "schema": "pcss.autonomous-run.v1",
+  "run_id": "pcss-20261217T081909Z-edfd02e",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp": "2026-12-17T08:20:10.602396+00:00",
+  "substrate": "x86_64 Debian 12 (local sandbox)",
+  "vacuity": {
+    "status": "VACUITY_PASS (from existing report; live re-run blocked by SRC path mismatch in vacuity_check.py)",
+    "report_path": "muni-production/ops/vacuity/vacuity_report.json",
+    "note": "ProofCarryingTransformation.lean currently NONTRIVIAL in report; prior vacuous state fixed"
+  },
+  "cross_environment": {
+    "verdict": "PASS",
+    "substrate": "local x86_64 (independent from canonical aarch64 measurement substrates)",
+    "exactness": "PASS (max_abs_error=0, bitwise equal)",
+    "benchmark": "PASS (75.56x informational)",
+    "fallback": "PASS",
+    "artifact": "evidence/runtime/cross-environment/"
+  },
+  "gates": {
+    "I": "not evaluated (no certificate presented)",
+    "R": "not evaluated",
+    "Q": "not evaluated",
+    "Q_inv": "not evaluated",
+    "Omega": "not evaluated",
+    "X": "PASS (local independent substrate)",
+    "L": "PARTIAL (existing vacuity report PASS; live script execution failed on path)"
+  },
+  "evidence_class": "AUDIT_ONLY",
+  "quarantined": [],
+  "establishes": "Cross-environment witness PASS on independent x86_64 substrate. Vacuity report on disk indicates PASS. No new candidate promoted.",
+  "unestablished": "No full PCSS certificate executed. Live vacuity_check.py failed due to missing src/ relative to proof/. No VERIFIED promotion. AGDGovernor remains FORMAL_PARTIAL."
+}
