@@ -1,0 +1,23 @@
+{
+  "run_id": "RUN_20261218T081900Z_AGD_AUDIT_edfd02e6",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp": "2026-12-18T08:19:00Z",
+  "gate_matrix": {
+    "I": "UNKNOWN",
+    "R": "UNKNOWN",
+    "Q": "FALSE",
+    "Q_inv": "FALSE",
+    "Omega": "FALSE",
+    "X": "UNKNOWN",
+    "L": "PASS_EXISTING_REPORT"
+  },
+  "vacuity_verdict": "VACUITY_PASS (existing report in muni-production/ops/vacuity/vacuity_report.json; not re-executed in this run)",
+  "cross_environment_verdict": "X=UNKNOWN (no recent independent substrate artifact observed; path evidence/runtime/cross-environment not present at pinned commit)",
+  "measured_speedup": "NONE (no native or host-language execution performed in this remote audit cycle)",
+  "determinism_verdict": "NOT_APPLICABLE",
+  "evidence_class": "AUDIT_ONLY",
+  "quarantined_artifacts": ["Any promotion to STRONG_LOCAL or VERIFIED", "SIM2XR historical numbers", "NEON N512 as non-publishable"],
+  "establishes": "Canonical wiring confirmed present at pinned SHA. Existing vacuity_report.json shows VACUITY_PASS. AGD formal workRatio=16 load-bearing separation from measured preserved in prior artifacts. No new measurements.",
+  "unestablished": "No independent re-execution of candidates. X gate not closed. Publisher strict_gate not run on new certificates. No algorithmic integration performed.",
+  "claim_strength": "AUDIT_ONLY <= EVIDENCE_STRENGTH"
+}
