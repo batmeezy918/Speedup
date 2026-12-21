@@ -1,0 +1,42 @@
+{
+  "run_id": "c61a34d2-46ed-4969-bd1f-5c92af8a646a",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-21T08:23:41Z",
+  "architecture": "x86_64",
+  "gate_matrix": {
+    "I": "UNKNOWN",
+    "R": "UNKNOWN",
+    "Q": "false",
+    "Q_inv": "false",
+    "Omega": "false",
+    "X": "UNKNOWN",
+    "L": "UNKNOWN"
+  },
+  "cross_environment": {
+    "verdict": "LOCAL_PASS_ON_X86_64",
+    "substrate": "local x86_64 (Linux, gcc 12.2, g++ 12.2)",
+    "exactness": "PASS",
+    "benchmark": "PASS (62.7x informational)",
+    "fallback": "PASS",
+    "note": "Same architecture as CI ubuntu-24.04 x86-64 runner. Does not close X for any aarch64-measured candidate. No recent CI artifact present. X remains UNKNOWN for promotion."
+  },
+  "vacuity": {
+    "verdict": "FAILED_TO_EXECUTE",
+    "reason": "lean not installed; script SRC path defect",
+    "prior_report_status": "no VACUOUS conclusions detected in existing vacuity_report.json; known prior defect in ProofCarryingTransformation.lean corrected per file comment"
+  },
+  "strict_gate_evaluation": {
+    "certificate": "evidence/certificates/PCSS_NEON_GEMM_N512_20261001T052954Z/certificate.json",
+    "result": "QUARANTINED",
+    "missing": ["quotient_forward", "reconstruction_reverse", "invariants", "artifacts", "hashes"]
+  },
+  "measured_speedups": {
+    "cross_env_local": "62.697x (informational, MUNI kernel on x86_64)",
+    "neon_n512_historical": "11.294605x median (aarch64, 3/3 >1x, not publishable)",
+    "agd_work_ratio": "16 (formal), measured ~15.96x historical"
+  },
+  "evidence_class": "QUARANTINE",
+  "establishes": "Local execution of MUNI cross-environment witness on x86_64 substrate produces EXACTNESS=PASS, BENCHMARK=PASS (finite positive), FALLBACK=PASS. NEON N512 certificate remains non-publishable under strict_gate. Vacuity gate could not be re-executed in this environment.",
+  "remains_unestablished": "Independent substrate X-gate closure for any candidate. Fresh vacuity audit (L). Any algorithmic speedup promotion to STRONG_LOCAL or VERIFIED. Determinism and full PCSS gate closure for new measurements.",
+  "quarantined": ["NEON N512 certificate (Q/Qinv/Omega false)", "any promotion pending L and X"]
+}

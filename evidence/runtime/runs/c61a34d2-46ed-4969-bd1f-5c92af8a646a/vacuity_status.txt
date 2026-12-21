@@ -1,0 +1,3 @@
+VACUITY_CHECK_STATUS: FAILED_TO_EXECUTE
+Reason: lean binary not present in environment; vacuity_check.py SRC path points to non-existent src/ (patched for attempt but still failed on missing lean).
+Existing report in muni-production/ops/vacuity/vacuity_report.json shows no VACUOUS conclusions in listed modules; ProofCarryingTransformation.lean comment confirms prior vacuity was corrected 2026-10-09.
