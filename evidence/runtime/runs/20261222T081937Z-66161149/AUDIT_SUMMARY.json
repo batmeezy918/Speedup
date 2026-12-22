@@ -1,0 +1,35 @@
+{
+  "run_id": "20261222T081937Z-66161149",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp": "2026-12-22T08:19:37Z",
+  "substrate": "x86_64 Linux (local sandbox, not independent CI)",
+  "vacuity_verdict": "VACUITY_PASS",
+  "cross_environment_verdict": "X=UNKNOWN",
+  "cross_environment_note": "Local x86_64 witness PASS (exactness, benchmark informational, fallback); no canonical CI artifact evidence/runtime/cross-environment/github-x86_64.txt present; same-arch local run does not close X relative to aarch64 measurement substrates.",
+  "gate_matrix": {
+    "I": "PARTIAL (commit pinned, hashes recorded locally)",
+    "R": "PARTIAL (local ops_bench and witness executed; no independent repeat substrate)",
+    "Q": "FORMAL_PARTIAL (Lean workRatio=16 for AGD; local exactness observed)",
+    "Q_inv": "FORMAL_PARTIAL",
+    "Omega": "FORMAL_PARTIAL",
+    "X": "UNKNOWN",
+    "L": "VACUITY_PASS but not sufficient alone for VERIFIED"
+  },
+  "measured_speedups": {
+    "ops_bench_local_x86_64": [
+      {"r":64,"m":64,"steps":64,"speedup":52.52,"exact":0},
+      {"r":64,"m":64,"steps":256,"speedup":63.57,"exact":0},
+      {"r":64,"m":64,"steps":1024,"speedup":64.82,"exact":0}
+    ],
+    "cross_env_witness_local": {"speedup":62.94,"max_abs_error":0,"bitwise_equal":true,"note":"timing informational only"}
+  },
+  "historical_preserved": {
+    "AGD_quotient": {"formal_work_ratio":16,"measured_hundredths":1596,"note":"measured ≠ work_ratio×100 separation preserved"},
+    "NEON_N512": {"speedup":11.554,"publishable":false,"reason":"Q, Q⁻¹, Ω gates false"},
+    "SIM2XR": "HISTORICAL_ARTIFACT only"
+  },
+  "evidence_class": "CANDIDATE",
+  "quarantined": ["X gate (no independent CI substrate witness in repo)", "NEON N512 (not publishable)", "SIM2XR (historical only)"],
+  "what_established": "Canonical paths exist; vacuity PASS on current proof corpus (ProofCarryingTransformation non-vacuous); local x86_64 MUNI ops_bench and cross-environment witness execute with bit-exact positive speedups matching traffic ratio order; AGD formal workRatio=16 with measured separation preserved.",
+  "what_unestablished": "Independent substrate X-gate closure; full PUBLISH = I∧R∧Q∧Q⁻¹∧Ω∧X∧L; any VERIFIED promotion."
+}
