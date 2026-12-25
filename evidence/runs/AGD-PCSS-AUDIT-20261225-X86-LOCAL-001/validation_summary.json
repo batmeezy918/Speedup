@@ -1,0 +1,61 @@
+{
+  "run_id": "AGD-PCSS-AUDIT-20261225-X86-LOCAL-001",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-25T08:25:00Z",
+  "substrate": "Linux x86_64 (sandbox hds-ige744ic78px, kernel 6.12.8)",
+  "audit_status": "CANONICAL_PATHS_PRESENT",
+  "missing_paths": [],
+  "gate_matrix": {
+    "I": false,
+    "R": false,
+    "Q": false,
+    "Q_inverse": false,
+    "Omega": false,
+    "X": true,
+    "L": "UNKNOWN"
+  },
+  "cross_environment": {
+    "verdict": "PASS",
+    "substrate": "Linux x86_64 independent sandbox (not aarch64 measurement device)",
+    "exactness": "PASS (max_abs_error=0, bitwise equal, FNV-1a64=13698687503655124261)",
+    "benchmark": "PASS (informational, ~62x local on this substrate)",
+    "fallback": "PASS",
+    "note": "Executed locally; CI artifact not re-verified in this run"
+  },
+  "vacuity": {
+    "verdict": "UNKNOWN_FRESH",
+    "reason": "Lean toolchain absent in execution environment; existing vacuity_report.json reports VACUITY_PASS but is not re-executed and module list differs from current proof/*.lean",
+    "action": "L remains UNKNOWN; no VERIFIED promotion"
+  },
+  "measurements": [
+    {
+      "candidate": "QKXR_TOWER_NATIVE",
+      "type": "internal_path_speedup",
+      "measured": 2.818,
+      "unit": "x",
+      "substrate": "x86_64 local",
+      "note": "Program-reported baseline_median_ms=15.252 / amortized_quotient=5.412; external process wall via runner was ~1.0x because same binary",
+      "evidence_class": "STRONG_LOCAL_CANDIDATE"
+    },
+    {
+      "candidate": "AGD_MUNI_CROSS_ENVIRONMENT_WITNESS",
+      "type": "informational_speedup",
+      "measured": 62.12,
+      "unit": "x",
+      "note": "Timing informational only; exactness and fallback closed X for this substrate"
+    }
+  ],
+  "publisher_strict_gate": "QUARANTINED (integrity/hash, Q, Q^{-1}, Omega, L false; R false on external timing)",
+  "evidence_class_assigned": "CANDIDATE / STRONG_LOCAL for QKXR local internal measurement; X=PASS on independent x86_64; L=UNKNOWN",
+  "quarantined": ["native certificate from pcss_native_runner_v2 (same-binary external timing)", "any promotion pending L re-execution"],
+  "established": [
+    "All declared canonical paths exist at pinned commit",
+    "Cross-environment witness compiles and PASSes EXACTNESS + FALLBACK + informational BENCHMARK on independent x86_64 substrate",
+    "QKXR tower native executes and reports internal ~2.82x on this substrate"
+  ],
+  "unestablished": [
+    "Fresh vacuity gate (Lean missing)",
+    "Full I/R/Q/Q^{-1}/Omega/L closure for any candidate",
+    "Promotion to VERIFIED"
+  ]
+}
