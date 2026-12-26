@@ -1,0 +1,26 @@
+{
+  "run_id": "RUN_20261226_0818_agd_audit",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp": "2026-12-26T08:18:00Z",
+  "substrate": "x86_64-linux (local sandbox)",
+  "vacuity_verdict": "VACUITY_PASS (from committed vacuity_report.json; local rerun blocked by SRC path expecting ops/vacuity/src)",
+  "cross_environment_verdict": "PASS",
+  "cross_environment_substrate": "x86_64-linux-gnu independent of any aarch64 measurement",
+  "cross_environment_details": {
+    "exactness": "PASS (max_abs_error=0, bitwise equal, FNV-1a64=13698687503655124261)",
+    "benchmark": "PASS (informational 66.6x)",
+    "fallback": "PASS"
+  },
+  "gate_matrix": {
+    "I": "UNKNOWN (no full certificate)",
+    "R": "UNKNOWN",
+    "Q": "FALSE (NEON not promoted; AGD FORMAL_PARTIAL)",
+    "Q_inv": "FALSE",
+    "Omega": "FALSE",
+    "X": "PASS",
+    "L": "PARTIAL (vacuity PASS, but no full Lean promotion)"
+  },
+  "evidence_class": "STRONG_LOCAL (cross-env witness only)",
+  "notes": "No promotion to VERIFIED. AGD remains FORMAL_PARTIAL. NEON N512 not publishable. SIM2XR historical only. Sub-one findings not observed in this run.",
+  "quarantined": ["NEON N512 (Q/Qinv/Omega false)", "any full VERIFIED claim"]
+}
