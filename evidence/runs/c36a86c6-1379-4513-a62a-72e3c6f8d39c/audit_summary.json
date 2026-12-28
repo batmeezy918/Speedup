@@ -1,0 +1,29 @@
+{
+  "run_id": "c36a86c6-1379-4513-a62a-72e3c6f8d39c",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp_utc": "2026-12-28T08:25:14Z",
+  "substrate": "Debian 12 x86_64 (sandbox)",
+  "phase": "AUDIT_ONLY",
+  "canonical_paths_verified": true,
+  "vacuity_verdict": "UNKNOWN",
+  "vacuity_reason": "Lean toolchain absent in execution environment; vacuity_check.py failed with FileNotFoundError on lean binary and src path. Historical vacuity_report.json reports VACUITY_PASS but is not re-verified in this run.",
+  "cross_environment_verdict": "UNKNOWN",
+  "cross_environment_substrate": "none observed; evidence/runtime/cross-environment/ absent",
+  "cross_environment_reason": "No canonical CI artifact present; witness not executed on independent substrate in this run.",
+  "gate_matrix": {
+    "I": false,
+    "R": false,
+    "Q": false,
+    "Q_inv": false,
+    "Omega": false,
+    "X": "UNKNOWN",
+    "L": "UNKNOWN"
+  },
+  "measured_speedup": null,
+  "determinism_verdict": "NOT_EXECUTED",
+  "evidence_class": "AUDIT_ONLY",
+  "quarantined": ["vacuity execution", "cross-environment witness execution"],
+  "established": "Canonical wiring intact at commit edfd02e6ffebc95f368e6093c6e7be8bab0feadc. All declared paths present. No promotion. Historical vacuity_report.json exists with VACUITY_PASS.",
+  "unestablished": "Current vacuity gate execution, cross-environment X gate on independent substrate, any new empirical speedup measurement, full gate matrix for any candidate.",
+  "notes": "No algorithmic integration or new measurement performed due to missing Lean toolchain and absence of independent substrate evidence. Claims lowered. Sub-one findings not generated as no execution occurred."
+}
