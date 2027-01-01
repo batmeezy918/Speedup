@@ -1,0 +1,5 @@
+RUN_ID=ac0fe590-1cee-4e35-b103-404fe1301d85
+COMMIT=edfd02e6ffebc95f368e6093c6e7be8bab0feadc
+TIMESTAMP=20270101T082352Z
+VACUITY=VACUITY_PASS (existing report; lean not re-run locally)
+X=PASS on local x86_64 (independent of prior aarch64 measurements; CI artifact absent)

@@ -1,0 +1,22 @@
+{
+  "run_id": "ac0fe590-1cee-4e35-b103-404fe1301d85",
+  "commit_sha": "edfd02e6ffebc95f368e6093c6e7be8bab0feadc",
+  "timestamp": "20270101T082352Z",
+  "gate_matrix": {
+    "I": "UNKNOWN",
+    "R": "UNKNOWN",
+    "Q": "UNKNOWN",
+    "Q_inv": "UNKNOWN",
+    "Omega": "UNKNOWN",
+    "X": "PASS",
+    "L": "PARTIAL"
+  },
+  "vacuity_verdict": "VACUITY_PASS",
+  "cross_environment_verdict": "PASS",
+  "cross_environment_substrate": "local x86_64 (Linux 6.12.123, gcc 12.2.0); CI artifact absent",
+  "measured_speedup": "none in this run (witness informational 64.38x on d=4096)",
+  "determinism_verdict": "not exercised",
+  "evidence_class": "AUDIT_EVIDENCE",
+  "quarantined": ["NEON N512 certificate remains non-publishable", "historical SIM2XR remains HISTORICAL_ARTIFACT"],
+  "notes": "Full PCSS execution not performed; audit only. Lean not re-run. Witness executed locally."
+}
